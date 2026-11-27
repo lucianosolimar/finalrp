@@ -1,0 +1,323 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sebrae Awards 2026 — Painel musical (39 slides)</title><style>
+:root{color-scheme:dark;--bg:#0b101b;--panel:#151d2b;--panel2:#1d293a;--text:#f6f4ef;--muted:#a6b1c1;--gold:#f3c979;--line:#344053;--green:#5dd6a2}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#273249 0%,var(--bg) 55%);font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:var(--text)}header{padding:30px max(20px,calc((100vw - 1120px)/2));border-bottom:1px solid var(--line)}.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-size:12px;font-weight:700}h1{font-size:clamp(28px,4vw,44px);margin:7px 0}p{color:var(--muted);line-height:1.55}main{max-width:1120px;margin:auto;padding:24px 20px 70px}.summary{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 17px;color:var(--muted)}.stat strong{color:var(--text);font-size:22px;display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:15px}.tile{border:1px solid var(--line);background:linear-gradient(145deg,#1a2433,#111a28);border-radius:15px;padding:19px}.tile.done{opacity:.65}.slide{color:var(--gold);font-size:12px;font-weight:750;letter-spacing:.1em}.tile h2{font-size:20px;margin:10px 0 6px}.track{color:#e3e9f0;font-size:14px;margin:0 0 16px}.time{font-size:13px;color:var(--muted);margin-bottom:16px}.time strong{color:var(--green)}.buttons{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:9px;padding:11px 13px;font-weight:650;cursor:pointer;text-decoration:none;font-size:13px}.btn:hover{border-color:var(--gold)}.btn.primary{background:var(--gold);color:#15191f;border-color:var(--gold)}.btn.primary:hover{background:#ffe1a5}.note{font-size:12px;color:var(--muted);margin:12px 0 0}.player{background:var(--panel);border:1px solid var(--line);border-radius:15px;margin-top:22px;padding:18px}.player h2{font-size:18px;margin:0 0 12px}.video{aspect-ratio:16/9;background:#05080d;border-radius:10px;overflow:hidden}.video iframe{width:100%;height:100%;border:0}.footer{font-size:13px;color:var(--muted);margin-top:18px}.check{display:flex;align-items:center;gap:8px;margin-top:15px;color:var(--muted);font-size:13px}.check input{accent-color:var(--gold);width:17px;height:17px}.hidden{display:none}@media(max-width:640px){header{padding:24px 18px}.grid{grid-template-columns:1fr}}
+</style></head><body><header><div class="eyebrow">Sebrae Awards 2026 · Cerimônia completa</div><h1>🎬 Mesa de Som — 39 slides</h1><p>Toque em <b style="color:#fff">Abrir no YouTube</b> para iniciar o vídeo na posição indicada. Para testar o trecho com fim definido, use <b style="color:#fff">Prévia no painel</b>.</p></header><main><div class="summary"><div class="stat"><strong>39</strong>slides em sequência</div><div class="stat"><strong>12</strong>inícios em 0:00</div><div class="stat"><strong>02</strong>trechos com fim definido</div></div><section id="grid" class="grid"></section><section class="player" id="playerBox"><h2 id="playerTitle">Prévia no painel</h2><div class="video" id="video"><div style="padding:28px;color:#a6b1c1">Selecione “Prévia no painel” em um dos slides.</div></div><p class="note">A prévia utiliza o reprodutor incorporado do YouTube. Dependendo das permissões do navegador e do vídeo, pode exigir um clique no player ou não estar disponível. O parâmetro de fim é aplicado somente na prévia incorporada, nos slides 04 e 05.</p><button class="btn" onclick="stopPreview()">■ Parar prévia</button></section><p class="footer">Importante: ao abrir o site do YouTube, o início é definido pelo link, mas os horários de fim não são controlados automaticamente. O painel não baixa nem armazena áudio. Para evitar reproduções em sequência, os links abrem somente o vídeo selecionado, sem a playlist/radio original. Nos demais slides, sem fim indicado, a reprodução segue até o final do vídeo ou até ser interrompida.</p></main><script>
+const slides=[
+ {
+  "n": 1,
+  "title": "Abertura",
+  "id": "7Be6_kZiC8Y",
+  "start": 0,
+  "end": null,
+  "track": "Trilha de abertura / transição"
+ },
+ {
+  "n": 2,
+  "title": "Categorias",
+  "id": "ZYz_pOptIMM",
+  "start": 0,
+  "end": null,
+  "track": "Trilha de abertura / transição"
+ },
+ {
+  "n": 3,
+  "title": "COMÉDIA",
+  "id": "swHV1kRtKFM",
+  "start": 0,
+  "end": null,
+  "track": "Trilha de abertura / transição"
+ },
+ {
+  "n": 4,
+  "title": "As Branquelas — COMÉDIA",
+  "id": "Cwkej79U3ek",
+  "start": 72,
+  "end": 85,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 5,
+  "title": "Divertida Mente 3",
+  "id": "cdRUKPdfZ5Y",
+  "start": 15,
+  "end": 25,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 6,
+  "title": "Sexta-Feira Muito Louca",
+  "id": "pQOogDKe74U",
+  "start": 0,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 7,
+  "title": "AÇÃO",
+  "id": "O3e6YbknyKg",
+  "start": 25,
+  "end": null,
+  "track": "Trilha de abertura / transição"
+ },
+ {
+  "n": 8,
+  "title": "Duro de Seguir",
+  "id": "pz7Y-0cY1zU",
+  "start": 0,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 9,
+  "title": "Top Gun",
+  "id": "xeQUxNf3G6k",
+  "start": 13,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 10,
+  "title": "Os Vingadores",
+  "id": "XNCQZ0wxphY",
+  "start": 0,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 11,
+  "title": "007",
+  "id": "U9FzgsF2T-s",
+  "start": 37,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 12,
+  "title": "Super Mario",
+  "id": "NTa6Xbzfq1U",
+  "start": 0,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 13,
+  "title": "As Panteras",
+  "id": "0lPQZni7I18",
+  "start": 153,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 14,
+  "title": "Velozes e Furiosos",
+  "id": "LDjK8VD0itE",
+  "start": 35,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 15,
+  "title": "NEGÓCIOS",
+  "id": "I3yL7L18XQY",
+  "start": 0,
+  "end": null,
+  "track": "Trilha de abertura / transição"
+ },
+ {
+  "n": 16,
+  "title": "Hitch",
+  "id": "772-gYqUDy8",
+  "start": 0,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 17,
+  "title": "O Poderoso Chefão",
+  "id": "AJgE_dLWsuQ",
+  "start": 42,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 18,
+  "title": "Uma Mente Brilhante",
+  "id": "eamiiuUmVz8",
+  "start": 63,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 19,
+  "title": "Jerry Maguire",
+  "id": "1lWJXDG2i0A",
+  "start": 74,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 20,
+  "title": "RITMO",
+  "id": "63GZp6sXpeQ",
+  "start": 20,
+  "end": null,
+  "track": "Trilha de abertura / transição"
+ },
+ {
+  "n": 21,
+  "title": "Dirty Dancing",
+  "id": "o3NndBTqC3Y",
+  "start": 94,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 22,
+  "title": "Footloose",
+  "id": "ltrMfT4Qz5Y",
+  "start": 62,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 23,
+  "title": "Nasce uma Estrela",
+  "id": "BpIf43m2ZQI",
+  "start": 162,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 24,
+  "title": "La La Land",
+  "id": "7CVfTd-_qbc",
+  "start": 194,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 25,
+  "title": "FICÇÃO",
+  "id": "eyKsJdzQO8g",
+  "start": 120,
+  "end": null,
+  "track": "Trilha de abertura / transição"
+ },
+ {
+  "n": 26,
+  "title": "A Origem",
+  "id": "RxabLA7UQ9k",
+  "start": 156,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 27,
+  "title": "De Volta para o Futuro",
+  "id": "8083S4dXP3k",
+  "start": 460,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 28,
+  "title": "O Senhor dos Resultados",
+  "id": "mSf7qWgFFPw",
+  "start": 244,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 29,
+  "title": "Harry Potter",
+  "id": "wtHra9tFISY",
+  "start": 204,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 30,
+  "title": "Matrix",
+  "id": "JlDBqvc7Mw0",
+  "start": 200,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 31,
+  "title": "REVIRAVOLTAS",
+  "id": "Ly9H63SLJJo",
+  "start": 39,
+  "end": null,
+  "track": "Trilha de abertura / transição"
+ },
+ {
+  "n": 32,
+  "title": "Karatê Kid",
+  "id": "1eQWdpWjXlk",
+  "start": 66,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 33,
+  "title": "Sociedade dos Empreendedores Vivos",
+  "id": "ffIuliItBvo",
+  "start": 993,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 34,
+  "title": "Corra que a FE26 Vem Aí!",
+  "id": "3QFmIGoJ_k4",
+  "start": 69,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 35,
+  "title": "Toy Story",
+  "id": "1MPZRcyTrcU",
+  "start": 0,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 36,
+  "title": "Moneyball",
+  "id": "QGJuMBdaqIw",
+  "start": 138,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 37,
+  "title": "PREMIAÇÃO ESPECIAL",
+  "id": "ZYz_pOptIMM",
+  "start": 0,
+  "end": null,
+  "track": "Trilha de abertura / transição"
+ },
+ {
+  "n": 38,
+  "title": "Prenda-me Se For Capaz",
+  "id": "2yreX_ZCfgM",
+  "start": 30,
+  "end": null,
+  "track": "Trecho selecionado para a premiação"
+ },
+ {
+  "n": 39,
+  "title": "Encerramento",
+  "id": "FP808MiJUcM",
+  "start": 40,
+  "end": null,
+  "track": "Trilha de abertura / transição"
+ }
+];
+const fmt=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+function youtubeUrl(s){return `https://www.youtube.com/watch?v=${encodeURIComponent(s.id)}&t=${s.start}s`}
+function preview(s){document.getElementById('playerTitle').textContent=`Prévia · Slide ${String(s.n).padStart(2,'0')} — ${s.title}`;let url=`https://www.youtube-nocookie.com/embed/${encodeURIComponent(s.id)}?autoplay=1&start=${s.start}&rel=0`;if(s.end!==null)url+=`&end=${s.end}`;document.getElementById('video').innerHTML='';const iframe=document.createElement('iframe');iframe.src=url;iframe.title=`Vídeo do slide ${s.n}`;iframe.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';iframe.allowFullscreen=true;document.getElementById('video').appendChild(iframe);document.getElementById('playerBox').scrollIntoView({behavior:'smooth',block:'start'});}
+function stopPreview(){document.getElementById('video').innerHTML='<div style="padding:28px;color:#a6b1c1">Prévia interrompida.</div>'}
+const grid=document.getElementById('grid');slides.forEach(s=>{const card=document.createElement('article');card.className='tile';card.innerHTML=`<div class="slide">SLIDE ${String(s.n).padStart(2,'0')}</div><h2>${s.title}</h2><p class="track">${s.track}</p><div class="time">▶ Início: <strong>${fmt(s.start)}</strong>${s.end===null?' · Sem limite de fim':' · Fim: <strong>'+fmt(s.end)+'</strong> · '+(s.end-s.start)+' segundos'}</div><div class="buttons"><a class="btn primary" target="_blank" rel="noopener noreferrer" href="${youtubeUrl(s)}">▶ Abrir no YouTube</a><button class="btn preview">▣ Prévia no painel</button></div><label class="check"><input type="checkbox"> Marcar como executado</label>`;card.querySelector('.preview').addEventListener('click',()=>preview(s));card.querySelector('input').addEventListener('change',e=>card.classList.toggle('done',e.target.checked));grid.appendChild(card)});
+</script></body></html>
